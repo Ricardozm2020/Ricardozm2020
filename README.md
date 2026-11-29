@@ -5,13 +5,15 @@
 </picture>
 </h1>
 
-<p>
-<picture>
-  <source media="(max-width: 520px), (min-width: 768px) and (max-width: 850px)" srcset="assets/agent-tree-compact.webp" />
-  <source media="(max-width: 1180px)" srcset="assets/agent-tree-medium.webp" />
-  <img src="assets/agent-tree.svg" width="1000" alt="Agent engineering, from roots to crown. Roots: separate evidence from model guesses, retrieve and rerank sources, test state transitions and measure retrieval recall. Trunk: let the model choose an action and observe the result. Code enforces valid transitions and run limits. Crown: validate tool arguments and permissions, and pause for human approval before consequential actions." />
-</picture>
+I’m an independent creator in the age of AI, exploring personal agents and how AI interacts with the physical world — and I’m open to job opportunities.
+
+<p align="center">
+  <a href="https://github.com/Ricardozm2020?tab=overview"><img align="top" width="412" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Ricardozm2020&amp;custom_title=GitHub%20Stats&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=201D35&amp;border_color=443E61&amp;title_color=C5B4FF&amp;text_color=F2EEFF&amp;icon_color=84DFD5&amp;rank_icon=github&amp;ring_color=201D35&amp;border_radius=12" /></a>
+  <a href="https://github.com/Ricardozm2020?tab=repositories"><img align="top" width="328" alt="Languages in public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=Ricardozm2020&amp;custom_title=Languages%20in%20Public%20Repos&amp;layout=compact&amp;card_width=360&amp;langs_count=8&amp;bg_color=201D35&amp;border_color=443E61&amp;title_color=98E7DA&amp;text_color=F2EEFF&amp;border_radius=12" /></a>
 </p>
+
+<!-- top-contributions:start -->
+<!-- top-contributions:end -->
 
 <p>
 <picture>
