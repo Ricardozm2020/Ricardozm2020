@@ -182,27 +182,4 @@ if __name__ == "__main__":
     month = focus_month(records)
     (ASSETS / "calendar.svg").write_text(calendar_svg(records), encoding="utf-8")
     (ASSETS / "skyline.svg").write_text(skyline_svg(month), encoding="utf-8")
-    focus = max(month)
-    total = sum(count for count, _ in records.values())
-    monthly = sum(count for count, _ in month.values())
-    active_days = sum(count > 0 for count, _ in month.values())
-    summaries = {
-        "README.md": (
-            f"The visitor-visible calendar records {total} contribution{'s' if total != 1 else ''} over the past year. "
-            f"In {focus:%B %Y}, {monthly} fell on {active_days} active day{'s' if active_days != 1 else ''}. "
-            "Each tile below is a day. Taller columns mark more contributions."
-        ),
-        "README.zh-CN.md": (
-            f"访客可见的日历在过去一年记录了 {total} 次贡献。{focus.year} 年 {focus.month} 月有 {monthly} 次，"
-            f"分布在 {active_days} 天。下图每块地砖代表一天，柱子越高，当天的贡献越多。"
-        ),
-    }
-    for filename, summary in summaries.items():
-        path = ASSETS.parent / filename
-        original = path.read_text(encoding="utf-8")
-        updated, matches = re.subn(r"(<!-- activity-summary -->).*?(<!-- /activity-summary -->)",
-                                   lambda m: f"{m[1]}\n{summary}\n{m[2]}", original, flags=re.S)
-        if matches != 1:
-            raise ValueError(f"Expected one activity summary in {filename}, found {matches}")
-        path.write_text(updated, encoding="utf-8")
     print(f"{min(records)} to {max(records)}: {sum(n for n, _ in records.values())} public-calendar contributions")
