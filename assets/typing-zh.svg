@@ -1,0 +1,15 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="410" height="36" viewBox="0 0 410 36" role="img" aria-labelledby="title">
+  <title id="title">追着一张表，看工作怎么交接。 / 和 AI 一起，把重复步骤写成工具。 / 把例外情况带回测试里。</title>
+  <style>
+    .line{opacity:0} .l0{opacity:1}
+    text{font:16px ui-monospace,Menlo,Consolas,monospace;fill:#58449d}
+    @media(prefers-color-scheme:dark){text{fill:#c5afff}}
+    @keyframes line{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+    @keyframes reveal{0%{clip-path:inset(0 100% 0 0)}50%,94%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+    .reveal{transform-box:fill-box}
+    @media(prefers-reduced-motion:no-preference){.l0 {animation:line 12s 0s linear infinite} .r0 {animation:reveal 4s steps(14, end) infinite}.l1 {animation:line 12s -8s linear infinite} .r1 {animation:reveal 4s steps(18, end) infinite}.l2 {animation:line 12s -4s linear infinite} .r2 {animation:reveal 4s steps(11, end) infinite}}
+  :root:target *{animation:none!important}
+</style>
+  <path d="m6 10 8 8-8 8m11-1h10" fill="none" stroke="#9282dc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="line l0"><svg x="34" y="0" width="226" height="36" overflow="hidden"><g class="reveal r0"><text x="0" y="24" textLength="224" lengthAdjust="spacingAndGlyphs">追着一张表，看工作怎么交接。</text></g></svg></g><g class="line l1"><svg x="34" y="0" width="265" height="36" overflow="hidden"><g class="reveal r1"><text x="0" y="24" textLength="263" lengthAdjust="spacingAndGlyphs">和 AI 一起，把重复步骤写成工具。</text></g></svg></g><g class="line l2"><svg x="34" y="0" width="178" height="36" overflow="hidden"><g class="reveal r2"><text x="0" y="24" textLength="176" lengthAdjust="spacingAndGlyphs">把例外情况带回测试里。</text></g></svg></g>
+</svg>

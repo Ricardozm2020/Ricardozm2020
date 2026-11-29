@@ -1,63 +1,52 @@
-# Hi, I'm Zhou Min 👋
+<h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/masthead.svg#still" />
+  <img src="assets/masthead.svg" alt="Zhou Min · AI product engineering" />
+</picture>
+</h1>
 
-**English** · [中文](README.zh-CN.md)
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-en.svg#still" />
+  <img src="assets/typing-en.svg" alt="Follow the workflow. Build with coding agents. Test the handoffs." />
+</picture>
+</p>
 
-I design and build business systems with AI coding agents.
+I build business software with AI coding agents. Before I write code, I like to follow a form from desk to desk and see who fills it in, who checks it, and who has to type the same thing into the next system.
 
-My work sits between product architecture, business automation, and hands-on implementation. I use tools like **Codex** and **Claude Code** to turn domain workflows into internal tools, AI-assisted products, data pipelines, and multi-end delivery systems.
+[Blog ↗](https://richardozm.vercel.app/) · [Public repositories ↗](https://github.com/Ricardozm2020?tab=repositories) · [简体中文](README.zh-CN.md)
 
-For me, AI coding is not a replacement for engineering judgment. It is a way to shorten the path from **business problem → system design → working product → operational iteration**.
+## On my workbench
 
-📍 Changsha · 💼 Open to AI automation / AI product / AI coding roles · 💻 [GitHub](https://github.com/Ricardozm2020)
+<p><img src="https://skillicons.dev/icons?i=py,fastapi,react,vue,mysql,redis,git,githubactions&amp;perline=8" width="380" alt="Python, FastAPI, React, Vue, MySQL, Redis, Git, and GitHub Actions" /></p>
 
----
+**When building**, I write down the rules and the exceptions, then work through the implementation with Codex and Claude Code.<br>
+**When testing**, I replay the handoff most likely to go wrong. If the same email arrives twice, for instance, the system should recognize it.
 
-## What I Do
+## Code & field notes
 
-- Translate company workflows into AI-assisted product and system designs.
-- Design architecture, service boundaries, data flows, and key business logic.
-- Build internal automation around reports, health management, operations, and multi-end user journeys.
-- Connect frontend, backend, LLM runtime, business data, mobile/H5, kiosk, object storage, and deployment workflows.
-- Use AI coding tools as daily engineering partners while keeping review, testing, and deployment discipline.
+**[Is it still the same email after you switch providers? ↗](https://github.com/Ricardozm2020/freight-ops-poc)**<br>
+A runnable Python example. I give each message its own ID, then walk through ten cases to see whether messages and attachments stay linked through a migration.
 
----
+**[Notes on vibe coding ↗](https://richardozm.vercel.app/blog/vibe-coding-thought)** · In Chinese<br>
+I used to click Accept in Claude Code and check the result later. I wrote about how I learned which decisions I wanted to keep for myself.
 
-## Selected Private Work
+## GitHub activity
 
-Most of my recent projects are local or private because they are tied to company business contexts. I describe them here by architecture and outcome instead of exposing internal details.
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/calendar.svg#still" />
+  <img src="assets/calendar.svg" alt="A snake follows the last year of dates on my public contribution calendar." />
+</picture>
+</p>
 
-🧠 **AI report interpretation platform** - Designed an end-to-end system for report ingestion, AI interpretation sessions, multimodal delivery, 3D/visual presentation, operations management, and production-readiness validation.
+<!-- activity-summary -->
+The visitor-visible calendar records 7 contributions over the past year. In November 2026, 4 fell on 2 active days. Each tile below is a day. Taller columns mark more contributions.
+<!-- /activity-summary -->
 
-🏥 **Health service SaaS and member system** - Built B-side and C-side service layers for health management workflows, including multi-role authentication, AI report/conversation endpoints, scheduled tasks, object storage, and cross-system integrations.
-
-🧪 **Smart health cabin / kiosk workflow** - Designed a local device + backend + WebView/H5 workflow around sessions, hardware state, WebSocket status, measurement data, infrared tasks, report generation, PDF export, and QR delivery.
-
-These projects were implemented heavily with AI coding, but the product framing, architecture, workflow design, and core logic were designed by me.
-
----
-
-## How I Work With AI Coding
-
-- I start from the business process, not from a prompt.
-- I turn vague requirements into schemas, interfaces, state machines, and testable service boundaries.
-- I use Codex, Claude Code, and similar tools to accelerate implementation, refactoring, documentation, and verification.
-- I keep the important decisions human-owned: architecture, edge cases, security boundaries, deployment constraints, and business logic.
-- I prefer shipping real internal tools and production-shaped demos over isolated AI experiments.
-
----
-
-## Tooling & Stack
-
-- **AI coding:** Codex, Claude Code, Gemini / AI Studio, agentic development workflows
-- **Backend:** Python, FastAPI, SQLAlchemy, Redis, MySQL, MinIO, APScheduler
-- **Frontend & mobile:** React, Vite, Vue, uni-app, H5, Android WebView
-- **AI systems:** LLM runtime design, provider abstraction, AI report interpretation, AI dialogue, multimodal delivery
-- **Delivery:** Git, GitHub Actions, Nginx, systemd, Playwright PDF rendering, pytest, Vitest
-
----
-
-## What I'm Looking For
-
-I am interested in roles and collaborations where companies want to turn real domain workflows into AI-augmented products or internal automation systems.
-
-The best fit for me is work around **AI automation transformation**, **AI product engineering**, **AI coding enablement**, or **full-stack AI systems**.
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline.svg#still" />
+  <img src="assets/skyline.svg" alt="An isometric calendar of the most recent active month, with its contribution and active-day totals." />
+</picture>
+</p>
