@@ -20,5 +20,3 @@
   <img src="assets/skyline.svg" alt="An isometric calendar of the most recent active month, with its contribution and active-day totals." />
 </picture>
 </p>
-
-[Blog ↗](https://richardozm.vercel.app/) · [Public repositories ↗](https://github.com/Ricardozm2020?tab=repositories) · [简体中文](README.zh-CN.md)
