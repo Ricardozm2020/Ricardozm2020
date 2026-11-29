@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 654" role="img" aria-labelledby="title description">
+  <title id="title">Agent engineering</title>
+  <desc id="description">An isometric tree of agent design decisions. Its roots represent context, retrieval and evaluation. The trunk is the agent loop constrained by workflow state. Its crown represents tools, permissions and human approval.</desc>
+  <view id="medium" viewBox="0 0 620 839"/>
+  <view id="compact" viewBox="0 0 320 1160"/>
+  <style>
+    .medium,.compact {display:none}
+    #medium:target ~ .wide,#compact:target ~ .wide {display:none}
+    #medium:target ~ .medium,#compact:target ~ .compact {display:inline}
+    text {font-family:system-ui,-apple-system,'Segoe UI',sans-serif;fill:#f3f1fc}
+    .headline {font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-1.8px;fill:#fff3e5}
+    .sub,.body {fill:#d2cfe0}
+    .name {font-size:25px;font-weight:620;letter-spacing:-.55px}
+    .body {font-size:17px}
+    .example {font:14px ui-monospace,Menlo,Consolas,monospace;fill:#b6afcf}
+    .stage {font:600 13px ui-monospace,Menlo,Consolas,monospace;letter-spacing:1.4px}
+    .crown {color:#9ce0c8}
+    .trunk {color:#d5b8f8}
+    .roots {color:#f1c78c}
+    .stage {fill:currentColor}
+    .lead {fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;opacity:.74}
+    .pin {fill:#171a2c;stroke:currentColor;stroke-width:1.6}
+    .sage {--light:#d0efd2;--mid:#90cdb5;--dark:#4f968d;--vein:#b2dcc0}
+    .mint {--light:#a9ebcc;--mid:#69cbb8;--dark:#378f91;--vein:#8ed3b6}
+    .pine {--light:#5fa4a0;--mid:#3e7b80;--dark:#304f65;--vein:#699492}
+    .iris {--light:#e1d2f7;--mid:#b39dd5;--dark:#796b9f;--vein:#d2bde7}
+    .dusk {--light:#a89bc9;--mid:#7e779e;--dark:#545575;--vein:#a397b8}
+  </style>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#201c35"/><stop offset=".56" stop-color="#191c2b"/><stop offset="1" stop-color="#172530"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#78989d" stop-opacity=".14"/><stop offset="1" stop-color="#78989d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bark" x2="1" y2=".2" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ceb4ac"/><stop offset=".47" stop-color="#99849d"/><stop offset="1" stop-color="#655f80"/>
+    </linearGradient>
+    <linearGradient id="stone" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#786778"/><stop offset="1" stop-color="#3d3c54"/>
+    </linearGradient>
+
+    <!-- A folded leaf has a lit plane, a shaded plane and a narrow underside. -->
+    <g id="leaf">
+      <path d="M0 0Q1-17 15-22L39-29Q34-12 25-4 13 5 0 0Z" fill="var(--mid)"/>
+      <path d="M0 0Q1-17 15-22L39-29 19-13Z" fill="var(--light)"/>
+      <path d="M0 0 19-13 39-29Q32-10 22-3 11 3 0 0Z" fill="var(--dark)"/>
+      <path d="m1-1 18-12 17-13" fill="none" stroke="var(--vein)" stroke-width=".85"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 0Q4-28-4-60" fill="none" stroke="var(--vein)" stroke-width="2.4" stroke-linecap="round"/>
+      <use href="#leaf" transform="translate(1 -10) rotate(22) scale(.68)"/>
+      <use href="#leaf" transform="translate(1 -19) scale(-.84 .84) rotate(9)"/>
+      <use href="#leaf" transform="translate(1 -30) rotate(2) scale(.91)"/>
+      <use href="#leaf" transform="translate(-1 -42) scale(-.73 .73) rotate(-5)"/>
+      <use href="#leaf" transform="translate(-3 -53) rotate(-27) scale(.76)"/>
+    </g>
+    <g id="tree">
+      <ellipse cx="225" cy="237" rx="218" ry="215" fill="url(#aura)"/>
+      <ellipse cx="229" cy="411" rx="128" ry="17" fill="#0e111d" opacity=".54"/>
+      <!-- Cutaway island: facets on top, exposed strata and branching roots below. -->
+      <path d="m50 349 58-23 77-16 63-5 75 18 59 25-35 28-50 19-74 15-67-13-64-28Z" fill="#647571"/>
+      <path d="m50 349 54 5 77-18 44 15-69 30-64-12Z" fill="#748780"/>
+      <path d="m50 349 58-23 77-16-4 26-77 18Z" fill="#8d9d90"/>
+      <path d="m181 336 4-26 63-5 75 18-60 13-38 15Z" fill="#7f9486"/>
+      <path d="m263 336 60-13 59 25-66 8-91-5Z" fill="#6a827b"/>
+      <path d="m156 381 69-30 91 5-19 39-74 15Z" fill="#607671"/>
+      <path d="m50 349 42 20 64 12 67 18 74-16 50-19 35-16-16 37-37 15-35 20-71 22-65-17-59-22-31-23Z" fill="url(#stone)"/>
+      <path d="m50 349 42 20 64 12 67 18-2 10-67-16-62-17-34-17Z" fill="#a5919a"/>
+      <path d="m223 399 74-16 50-19 35-16-8 13-33 16-46 19-74 13Z" fill="#786d88"/>
+      <path d="m99 403 59 22 65 17 71-22 35-20-35 12-71 15-65-12Z" fill="#4b465e"/>
+      <path d="m74 371 21 12 40 11m122 22 37-11 24-10m-150 15 32 8" fill="none" stroke="#c4a4ab" stroke-opacity=".37" stroke-width="1.2"/>
+      <g fill="none" stroke="#d8baa0" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m224 353-29 12-27 18-26 2-20 12m46-14-5 12-16 8m73-49 17 14 7 21 19 11 10 16m-29-27 15-10 19-4m-60-6 3 18-11 20 2 15" stroke-width="2.2"/>
+        <path d="m141 385-13-5-13 3m48 12 1 9-9 5m109-8 14 1 10 6m-76 0-12-1-10 7m-31-11-2 7" stroke-width="1.1"/>
+      </g>
+      <!-- Far boughs and foliage sit behind the lit face of the trunk. -->
+      <path d="M224 266Q236 219 265 198T309 132M213 228Q203 188 193 156T174 110M228 206Q244 175 245 149T265 92" fill="none" stroke="#69667b" stroke-width="7.5" stroke-linecap="round"/>
+      <g class="pine">
+        <use href="#sprig" transform="translate(305 152) rotate(29) scale(.94)"/>
+        <use href="#sprig" transform="translate(276 159) rotate(-19) scale(1.05)"/>
+        <use href="#sprig" transform="translate(211 154) rotate(-12)"/>
+      </g>
+      <g class="dusk">
+        <use href="#sprig" transform="translate(180 132) rotate(-25) scale(.94)"/>
+        <use href="#sprig" transform="translate(146 165) rotate(-52) scale(1.02)"/>
+        <use href="#sprig" transform="translate(249 135) rotate(7) scale(.88)"/>
+      </g>
+      <!-- Continuous, tapering limbs. The second face follows each bend. -->
+      <path d="M211 357Q229 332 222 303L216 283Q183 269 165 245L147 222 111 214Q87 212 66 191L72 188Q92 204 115 205L158 212 178 235Q196 254 219 260L223 243 208 217 183 196 166 176 157 149 131 129 140 127 165 143 177 169 195 188 212 198 222 173 218 146 229 119 235 83 241 82 238 121 229 149 234 172 226 207 242 231Q260 217 273 193L290 166 324 153 352 128 359 130 331 162 301 176 281 209 254 239 249 254Q271 251 287 242L312 217 349 207 377 188 382 193 354 215 320 227 297 251Q274 268 248 272L246 296Q257 326 243 348L265 357 294 363 264 365 236 357 217 366 191 376 168 376 200 361 175 364 145 358 177 358Z" fill="url(#bark)"/>
+      <path d="m211 357 17-32-2-26-10-16 8-17 12 16 5 28-5 28-17 20-28 18-23 0 32-15Z" fill="#b8a1a3"/>
+      <path d="m225 303 11-21 12-10-2 24q11 31-3 52l22 9 29 6-30 2-28-8-19 9 16-25Z" fill="#746d88"/>
+      <path d="m216 283-20-16-31-22-18-23-36-8-30-12 34 7 39 7 21 25 30 21 14 4Z" fill="#cdb5ae"/>
+      <path d="m218 258 5-15-15-26-25-21-17-20-9-27 9 6 10 26 24 21 17 9 16 30-1 16Z" fill="#a38d9e"/>
+      <path d="m226 207 16 24 16-14 15-24 17-27 34-13-29 17-16 30-17 26-19 16-5 17-5-20Z" fill="#c0aaa8"/>
+      <path d="m249 254 38-12 25-25 37-10-34 16-24 25-43 18Z" fill="#c2adaa"/>
+      <path d="m212 198 10-25-4-27 11-27 6-36 1 40-11 26 4 24-10 33Z" fill="#c9b3ab"/>
+      <path d="m199 359 14-15 5-13m14-27 3-17m15-42 11-12m-89-4 10 10m47 116 14-4 13 2" fill="none" stroke="#e4c8b2" stroke-opacity=".68" stroke-linecap="round" stroke-width="1.4"/>
+      <!-- Each spray is a branch of individually folded leaves. -->
+      <g class="dusk">
+        <use href="#sprig" transform="translate(130 209) rotate(-46) scale(.91)"/>
+        <use href="#sprig" transform="translate(83 195) rotate(-51) scale(.79)"/>
+      </g>
+      <g class="iris">
+        <use href="#sprig" transform="translate(142 137) rotate(-38) scale(1.03)"/>
+        <use href="#sprig" transform="translate(167 163) rotate(-6) scale(.79)"/>
+        <use href="#sprig" transform="translate(76 193) rotate(-49) scale(.76)"/>
+        <use href="#sprig" transform="translate(111 210) rotate(-19) scale(.73)"/>
+      </g>
+      <g class="mint">
+        <use href="#sprig" transform="translate(324 159) rotate(15) scale(1.02)"/>
+        <use href="#sprig" transform="translate(354 139) rotate(49) scale(.81)"/>
+        <use href="#sprig" transform="translate(348 213) rotate(32) scale(.85)"/>
+        <use href="#sprig" transform="translate(376 197) rotate(62) scale(.68)"/>
+      </g>
+      <g class="sage">
+        <use href="#sprig" transform="translate(235 103) rotate(-24) scale(.85)"/>
+        <use href="#sprig" transform="translate(239 88) rotate(20) scale(.86)"/>
+        <use href="#sprig" transform="translate(309 168) rotate(-22) scale(.78)"/>
+      </g>
+    </g>
+
+    <!-- All three compositions use the same six labels and the same illustration. -->
+    <g id="stage-crown" class="crown"><path d="m0-6 4-4 4 4-4 4Z" fill="currentColor"/><text x="17" class="stage">CROWN / ACTIONS</text></g>
+    <g id="stage-trunk" class="trunk"><path d="m0-6 4-4 4 4-4 4Z" fill="currentColor"/><text x="17" class="stage">TRUNK / EXECUTION</text></g>
+    <g id="stage-roots" class="roots"><path d="m0-6 4-4 4 4-4 4Z" fill="currentColor"/><text x="17" class="stage">ROOTS / EVIDENCE</text></g>
+    <g id="tools">
+      <text class="name">Tool contracts</text>
+      <text class="body" y="26">Check inputs and permissions</text>
+      <text class="body" y="48">before a tool can act.</text>
+      <text class="example" y="72">Zod for input schemas</text>
+    </g>
+    <g id="approval">
+      <text class="name">Human approval</text>
+      <text class="body" y="26">Let the agent draft a follow-up.</text>
+      <text class="body" y="48">Ask before sending it.</text>
+    </g>
+    <g id="loop">
+      <text class="name">Agent loop</text>
+      <text class="body" y="26">Choose an action. Read its result.</text>
+      <text class="body" y="48">Then continue or stop.</text>
+      <text class="example" y="72">LangChain for tool calls</text>
+    </g>
+    <g id="state">
+      <text class="name">Workflow state</text>
+      <text class="body" y="26">Code enforces valid transitions</text>
+      <text class="body" y="48">and sets time limits on each run.</text>
+      <text class="example" y="72">LangGraph for routing</text>
+    </g>
+    <g id="context">
+      <text class="name">Context &amp; retrieval</text>
+      <text class="body" y="26">Keep facts apart from guesses.</text>
+      <text class="body" y="48">Retrieve evidence with sources.</text>
+      <text class="example" y="72">Hybrid search + reranking</text>
+    </g>
+    <g id="eval">
+      <text class="name">Evaluation</text>
+      <text class="body" y="26">Test allowed and blocked steps.</text>
+      <text class="body" y="48">Score recall on real questions.</text>
+      <text class="example" y="72">Top-5 recall</text>
+    </g>
+    <g id="annotated-tree">
+      <use href="#tree"/>
+      <g class="crown"><path class="lead" d="m330 137 37-33h70"/><circle class="pin" cx="330" cy="137" r="4"/><text x="447" y="110" class="stage" style="font-size:20px">CROWN</text></g>
+      <g class="trunk"><path class="lead" d="m238 274 91-20h108"/><circle class="pin" cx="238" cy="274" r="4"/><text x="447" y="260" class="stage" style="font-size:20px">TRUNK</text></g>
+      <g class="roots"><path class="lead" d="m259 398 100 8h78"/><circle class="pin" cx="259" cy="398" r="4"/><text x="447" y="412" class="stage" style="font-size:20px">ROOTS</text></g>
+    </g>
+  </defs>
+  <g class="wide">
+    <rect width="1000" height="654" rx="18" fill="url(#paper)"/>
+    <text class="headline" x="38" y="68" font-size="53">Agent engineering</text>
+    <text class="sub" x="41" y="102" font-size="20">The model chooses an action. The runtime decides whether it can run.</text>
+    <path d="M40 130h920" stroke="#454153"/>
+    <use href="#tree" transform="translate(263 155) scale(1.06)"/>
+    <g class="crown">
+      <path class="lead" d="M270 194h40l41 52 33 37m324-89h-30l-26 43-24 39"/>
+      <circle class="pin" cx="384" cy="283" r="4"/><circle class="pin" cx="628" cy="276" r="4"/>
+    </g>
+    <g class="trunk">
+      <path class="lead" d="M299 363h76l58 34 58 14m217-48h-78l-68 42-44 28"/>
+      <circle class="pin" cx="491" cy="411" r="4"/><circle class="pin" cx="518" cy="433" r="4"/>
+    </g>
+    <g class="roots">
+      <path class="lead" d="M289 530h46l43 15 55 21m275-36h-44l-45 24-59 24"/>
+      <circle class="pin" cx="433" cy="566" r="4"/><circle class="pin" cx="560" cy="578" r="4"/>
+    </g>
+    <use href="#stage-crown" x="40" y="169"/><use href="#tools" x="40" y="204"/><use href="#approval" x="727" y="204"/>
+    <use href="#stage-trunk" x="40" y="338"/><use href="#loop" x="40" y="373"/><use href="#state" x="727" y="373"/>
+    <use href="#stage-roots" x="40" y="505"/><use href="#context" x="40" y="540"/><use href="#eval" x="727" y="540"/>
+  </g>
+  <g class="medium">
+    <rect width="620" height="839" rx="14" fill="url(#paper)"/>
+    <text class="headline" x="25" y="54" font-size="43">Agent engineering</text>
+    <text class="sub" x="27" y="82" font-size="17">The model chooses an action. The runtime decides whether it can run.</text>
+    <use href="#annotated-tree" transform="translate(128 86) scale(.65)"/>
+    <path d="M26 385h568m-568 149h568m-568 149h568" stroke="#454153"/>
+    <use href="#stage-crown" x="27" y="409"/><use href="#tools" x="27" y="443"/><use href="#approval" x="325" y="443"/>
+    <use href="#stage-trunk" x="27" y="558"/><use href="#loop" x="27" y="592"/><use href="#state" x="325" y="592"/>
+    <use href="#stage-roots" x="27" y="707"/><use href="#context" x="27" y="741"/><use href="#eval" x="325" y="741"/>
+  </g>
+  <g class="compact">
+    <rect width="320" height="1160" rx="12" fill="url(#paper)"/>
+    <text class="headline" x="17" y="40" font-size="33">Agent engineering</text>
+    <text class="sub" x="18" y="67" font-size="16">The model chooses an action.</text>
+    <text class="sub" x="18" y="87" font-size="16">The runtime decides whether it can run.</text>
+    <use href="#annotated-tree" transform="translate(2 99) scale(.59)"/>
+    <path d="M18 370h284M18 612h284M18 887h284" stroke="#454153"/>
+    <use href="#stage-crown" x="18" y="395"/><use href="#tools" x="18" y="428"/><use href="#approval" x="18" y="542"/>
+    <use href="#stage-trunk" x="18" y="638"/><use href="#loop" x="18" y="673"/><use href="#state" x="18" y="788"/>
+    <use href="#stage-roots" x="18" y="913"/><use href="#context" x="18" y="948"/><use href="#eval" x="18" y="1063"/>
+  </g>
+</svg>

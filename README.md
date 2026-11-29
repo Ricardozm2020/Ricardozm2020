@@ -5,7 +5,13 @@
 </picture>
 </h1>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,react,vue,mysql,redis,git,githubactions&amp;perline=8" width="380" alt="Python, FastAPI, React, Vue, MySQL, Redis, Git, and GitHub Actions" /></p>
+<p>
+<picture>
+  <source media="(max-width: 520px), (min-width: 768px) and (max-width: 850px)" srcset="assets/agent-tree-compact.webp" />
+  <source media="(max-width: 1180px)" srcset="assets/agent-tree-medium.webp" />
+  <img src="assets/agent-tree.svg" width="1000" alt="Agent engineering, from roots to crown. Roots: separate evidence from model guesses, retrieve and rerank sources, test state transitions and measure retrieval recall. Trunk: let the model choose an action and observe the result. Code enforces valid transitions and run limits. Crown: validate tool arguments and permissions, and pause for human approval before consequential actions." />
+</picture>
+</p>
 
 <p>
 <picture>
