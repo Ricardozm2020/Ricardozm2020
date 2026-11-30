@@ -1,7 +1,8 @@
 name: Refresh public profile activity
 on:
   schedule:
-    - cron: '23 2 * * *'
+    # Every six hours. GitHub may start scheduled runs late when it is busy.
+    - cron: '23 */6 * * *'
   workflow_dispatch:
 
 jobs:
@@ -15,7 +16,14 @@ jobs:
       - name: Update activity calendars
         run: |
           python3 scripts/update_activity.py
-          git add assets/calendar.svg assets/skyline.svg
+          git add assets/calendar-*.svg assets/skyline-*.svg
+      - name: Update activity and language cards
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/update_stats.py
+          git add assets/stats-*.svg assets/languages-*.svg
       - name: Update top contributions
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: |
