@@ -1,5 +1,5 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="960" viewBox="0 0 680 214" role="img" aria-labelledby="title">
-<title id="title">December 2026: 7 contributions on 1 active days. Each tile is one day.</title>
+<title id="title">December 2026: 11 contributions on 2 active days. Each tile is one day.</title>
 <style>
 text{font-family:ui-monospace,Menlo,monospace}
 @keyframes glint{from{opacity:.45;transform:translateY(0)}to{opacity:1;transform:translateY(-4px)}}
@@ -7,12 +7,12 @@ text{font-family:ui-monospace,Menlo,monospace}
 :root:target *{animation:none!important}
 </style>
 <rect width="680" height="214" rx="12" fill="#201d35"/>
-<g><path fill="#655291" d="M119 47.0l20 9v53.0l-20 -9Z"/><path fill="#3f416c" d="M139 56.0l20 -9v53.0l-20 9Z"/><path fill="#7767b4" d="M139 38.0l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="139" cy="44.0" r="3" fill="#fff1ca" style="animation-delay:-1s"/>
+<g><path fill="#655291" d="M119 47.0l20 9v53.0l-20 -9Z"/><path fill="#3f416c" d="M139 56.0l20 -9v53.0l-20 9Z"/><path fill="#7767b4" d="M139 38.0l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="139" cy="44.0" r="3" fill="#fff1ca" style="animation-delay:-1s"/><g><path fill="#655291" d="M97 67.8l20 9v42.2l-20 -9Z"/><path fill="#3f416c" d="M117 76.8l20 -9v42.2l-20 9Z"/><path fill="#7767b4" d="M117 58.8l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="117" cy="64.8" r="3" fill="#fff1ca" style="animation-delay:-2s"/>
 <path d="M340 43V173" stroke="#47415e"/>
 <g transform="translate(366 0)">
 <text y="56" font-size="13" letter-spacing="2" fill="#cabbed">MONTH IN FOCUS</text>
 <text y="110" font-size="49" letter-spacing="-3" fill="#f7eee3">2026.12</text>
-<text y="148" font-size="25" fill="#a5e7dc">7 contributions</text>
-<text y="179" font-size="22" fill="#c7badf">1 active day</text>
+<text y="148" font-size="25" fill="#a5e7dc">11 contributions</text>
+<text y="179" font-size="22" fill="#c7badf">2 active days</text>
 </g>
 </svg>
