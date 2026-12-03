@@ -1,5 +1,5 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="960" viewBox="0 0 680 214" role="img" aria-labelledby="title">
-<title id="title">December 2026: 11 contributions on 2 active days. Each tile is one day.</title>
+<title id="title">December 2026: 46 contributions on 3 active days. Each tile is one day.</title>
 <style>
 text{font-family:ui-monospace,Menlo,monospace}
 @keyframes glint{from{opacity:.45;transform:translateY(0)}to{opacity:1;transform:translateY(-4px)}}
@@ -7,12 +7,12 @@ text{font-family:ui-monospace,Menlo,monospace}
 :root:target *{animation:none!important}
 </style>
 <rect width="680" height="214" rx="12" fill="#f7f5fc"/>
-<g><path fill="#8b78d6" d="M119 47.0l20 9v53.0l-20 -9Z"/><path fill="#6551b8" d="M139 56.0l20 -9v53.0l-20 9Z"/><path fill="#cbbff2" d="M139 38.0l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="139" cy="44.0" r="3" fill="#f08a6c" style="animation-delay:-1s"/><g><path fill="#8b78d6" d="M97 67.8l20 9v42.2l-20 -9Z"/><path fill="#6551b8" d="M117 76.8l20 -9v42.2l-20 9Z"/><path fill="#cbbff2" d="M117 58.8l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="117" cy="64.8" r="3" fill="#f08a6c" style="animation-delay:-2s"/>
+<g><path fill="#8b78d6" d="M119 64.7l20 9v35.3l-20 -9Z"/><path fill="#6551b8" d="M139 73.7l20 -9v35.3l-20 9Z"/><path fill="#cbbff2" d="M139 55.7l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="139" cy="61.7" r="3" fill="#f08a6c" style="animation-delay:-1s"/><g><path fill="#8b78d6" d="M97 66.6l20 9v43.4l-20 -9Z"/><path fill="#6551b8" d="M117 75.6l20 -9v43.4l-20 9Z"/><path fill="#a08ae6" d="M117 57.6l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="117" cy="63.6" r="3" fill="#f08a6c" style="animation-delay:-2s"/><g><path fill="#8b78d6" d="M75 67.0l20 9v53.0l-20 -9Z"/><path fill="#6551b8" d="M95 76.0l20 -9v53.0l-20 9Z"/><path fill="#3f2f96" d="M95 58.0l20 9-20 9-20 -9Z"/></g><circle class="beacon" cx="95" cy="64.0" r="3" fill="#f08a6c" style="animation-delay:-0s"/>
 <path d="M340 43V173" stroke="#dcd6ec"/>
 <g transform="translate(366 0)">
 <text y="56" font-size="13" letter-spacing="2" fill="#6d5bb8">MONTH IN FOCUS</text>
 <text y="110" font-size="49" letter-spacing="-3" fill="#2b2540">2026.12</text>
-<text y="148" font-size="25" fill="#1f8f86">11 contributions</text>
-<text y="179" font-size="22" fill="#6d6688">2 active days</text>
+<text y="148" font-size="25" fill="#1f8f86">46 contributions</text>
+<text y="179" font-size="22" fill="#6d6688">3 active days</text>
 </g>
 </svg>
