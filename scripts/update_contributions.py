@@ -1,5 +1,6 @@
 """Show up to three external public repositories, ranked by the author's merged PRs."""
 import json
+import os
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -14,6 +15,16 @@ END = "<!-- top-contributions:end -->"
 SEARCH_URL = "https://api.github.com/search/issues"
 
 
+def search_headers():
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": f"{USERNAME}-profile",
+    }
+    if os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    return headers
+
+
 def merged_pull_requests(start, end):
     stamp = "%Y-%m-%dT%H:%M:%SZ"
     query = (f"is:public is:pr is:merged author:{USERNAME} -user:{USERNAME} "
@@ -21,7 +32,7 @@ def merged_pull_requests(start, end):
     page = 1
     while True:
         params = urlencode(dict(q=query, sort="created", order="asc", per_page=100, page=page))
-        request = Request(f"{SEARCH_URL}?{params}", headers={"User-Agent": "Ricardozm2020-profile"})
+        request = Request(f"{SEARCH_URL}?{params}", headers=search_headers())
         with urlopen(request, timeout=30) as response:
             result = json.load(response)
             remaining = response.headers.get("X-RateLimit-Remaining")

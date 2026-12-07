@@ -1,8 +1,8 @@
 name: Refresh public profile activity
 on:
   schedule:
-    # Every six hours. GitHub may start scheduled runs late when it is busy.
-    - cron: '23 */6 * * *'
+    # Once daily at 16:23 UTC (00:23 UTC+8). GitHub may start scheduled runs late when busy.
+    - cron: '23 16 * * *'
   workflow_dispatch:
 
 jobs:
@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    env:
+      CONTRIB_CACHE: /tmp/profile-contributions.json
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         id: checkout
@@ -26,6 +28,8 @@ jobs:
           git add assets/stats-*.svg assets/languages-*.svg
       - name: Update top contributions
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/update_contributions.py
           git add README.md
