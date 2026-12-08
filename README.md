@@ -11,7 +11,7 @@ I’m an independent builder working on **personal agents** and the **agent infr
 
 **Reach me:** [ricardozm007@gmail.com](mailto:ricardozm007@gmail.com) · [X @RichardZ41669](https://x.com/RichardZ41669)
 
-## Now building
+## Selected work
 
 <a href="https://github.com/Ricardozm2020/MeLi">
 <picture>
@@ -27,23 +27,6 @@ I’m an independent builder working on **personal agents** and the **agent infr
 - **Built-in Matrix messaging:** humans and agents collaborate in the same self-hostable rooms (end-to-end encryption in progress).
 
 <sub>Python · FastAPI · Tauri 2 · React · TypeScript · Rust</sub>
-
-<br />
-
-<a href="https://github.com/Ricardozm2020/Wayport">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ricardozm2020/Wayport/main/docs/images/banner-dark.png" />
-  <img src="https://raw.githubusercontent.com/Ricardozm2020/Wayport/main/docs/images/banner-light.png" alt="Wayport: one gateway for every agent in your company" />
-</picture>
-</a>
-
-**[Wayport](https://github.com/Ricardozm2020/Wayport)** is an open-source agent capability gateway that puts one front door on heterogeneous company agents.
-
-- **One API, adapter-based:** expose Dify apps and HTTP/SSE in-house agents behind OpenAI-compatible, REST, and A2A discovery endpoints without rewriting them.
-- **Per-consumer governance:** hashed API keys, capability allowlists, rate limits, and isolated visibility per team or app.
-- **Single-binary observability:** embedded admin UI tracking calls, error rates, latency, tokens, and unused capabilities.
-
-<sub>Go · TypeScript · React · Docker</sub>
 
 ## Activity
 
