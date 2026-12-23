@@ -6,7 +6,7 @@ from html import escape
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from theme import CARD_RADIUS, FONT_MONO, FONT_SANS, FONT_SERIF, LANGUAGE_COLORS, THEMES
+from theme import CARD_RADIUS, DISPLAY_WEIGHT, FONT_MONO, FONT_SANS, LANGUAGE_COLORS, THEMES
 from update_activity import USERNAME, USER_AGENT, fetch_contribution_records
 
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
@@ -118,7 +118,7 @@ def stats_svg(total, rows, t):
 <rect x="0.5" y="0.5" width="494" height="194" rx="{CARD_RADIUS}" fill="{t["surface"]}" stroke="{t["hairline"]}"/>
 <line x1="1" y1="44.5" x2="494" y2="44.5" stroke="{t["hairline"]}"/>
 <text x="26" y="28" font-family="{FONT_MONO}" font-size="11" font-weight="500" letter-spacing="1.6" fill="{t["ink_subtle"]}">GITHUB ACTIVITY</text>
-<text x="26" y="112" font-family="{FONT_SERIF}" font-size="58" font-weight="400" letter-spacing="-2" fill="{t["ink"]}">{total:,}</text>
+<text x="26" y="112" font-family="{FONT_SANS}" font-size="58" font-weight="{DISPLAY_WEIGHT}" letter-spacing="-2" fill="{t["ink"]}">{total:,}</text>
 <text x="28" y="151" font-family="{FONT_SANS}" font-size="13.5" font-weight="600" fill="{t["accent"]}">contributions</text>
 <text x="28" y="170" font-family="{FONT_SANS}" font-size="12" fill="{t["ink_subtle"]}">in the past year</text>
 <line x1="218.5" y1="62" x2="218.5" y2="176" stroke="{t["hairline"]}"/>

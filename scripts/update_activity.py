@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import Request, urlopen
 
-from theme import CARD_RADIUS, FONT_MONO, FONT_SANS, FONT_SERIF, THEMES
+from theme import CARD_RADIUS, DISPLAY_WEIGHT, FONT_MONO, FONT_SANS, THEMES
 
 USERNAME = "Ricardozm2020"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
@@ -214,7 +214,7 @@ def skyline_svg(window, t):
 <line x1="336.5" y1="30" x2="336.5" y2="190" stroke="{t["hairline"]}"/>
 <g transform="translate(366 0)">
 <text y="58" font-family="{FONT_MONO}" font-size="11" font-weight="500" letter-spacing="1.8" fill="{t["ink_subtle"]}">LAST 30 DAYS</text>
-<text y="106" font-family="{FONT_SERIF}" font-size="31" font-weight="400" letter-spacing="-0.8" fill="{t["ink"]}">{first:%b %d} — {last:%b %d}</text>
+<text y="106" font-family="{FONT_SANS}" font-size="30" font-weight="{DISPLAY_WEIGHT}" letter-spacing="-1" fill="{t["ink"]}">{first:%b %d} — {last:%b %d}</text>
 <text y="145" font-family="{FONT_SANS}" font-size="21" font-weight="600" fill="{t["accent"]}">{total:,} contribution{"s" if total != 1 else ""}</text>
 <text y="174" font-family="{FONT_MONO}" font-size="13" fill="{t["ink_muted"]}">{n_active} active day{"s" if n_active != 1 else ""} · peak {peak}</text>
 </g>
