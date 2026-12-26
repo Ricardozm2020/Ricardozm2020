@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
+  <text x="3" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" letter-spacing="1.8" fill="#9399a2">HOW I WORK</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <path d="M11 62V308" stroke="#30363d" stroke-width="2"/>
+    <circle cx="11" cy="62" r="8" fill="#0d1117" stroke="#b5bac1" stroke-width="2"/>
+    <text x="40" y="70" font-size="23" fill="#f0f1f3">Business need</text><text x="40" y="99" font-size="18" fill="#b5bac1">Start with the people who own the process</text>
+    <circle cx="11" cy="144" r="8" fill="#ff7f61" stroke="#ff7f61" stroke-width="2"/>
+    <text x="40" y="152" font-size="23" fill="#f0f1f3">AI fit</text><text x="40" y="181" font-size="18" fill="#b5bac1">Split the work between model, code and people</text>
+    <circle cx="11" cy="226" r="8" fill="#0d1117" stroke="#b5bac1" stroke-width="2"/>
+    <text x="40" y="234" font-size="23" fill="#f0f1f3">Live system</text><text x="40" y="263" font-size="18" fill="#b5bac1">Build it into products already in use</text>
+    <circle cx="11" cy="308" r="8" fill="#0d1117" stroke="#b5bac1" stroke-width="2"/>
+    <text x="40" y="316" font-size="23" fill="#f0f1f3">Team adoption</text><text x="40" y="345" font-size="18" fill="#b5bac1">Train people to work with AI themselves</text>
+  </g>
+</svg>

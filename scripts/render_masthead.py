@@ -25,8 +25,8 @@ def masthead_svg(t, small, still):
     transform = 'translate(406 79) scale(.385)' if small else 'translate(812 120) scale(.59)'
     size = 65 if small else 95
     label = 'APPLIED AI ENGINEER'
-    roles = 'Personal Agent Builder · Agent Infrastructure'
-    topics = 'Memory · Context Gateways · Local-First Systems'
+    roles = 'Personal Agents · AI Infrastructure'
+    topics = 'From business problem to working system'
     motion = '' if still else f"""
     @media (prefers-reduced-motion:no-preference) {{
       circle {{ animation:pass 18s linear infinite }}
